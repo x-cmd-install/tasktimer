@@ -94,3 +94,15 @@
     - carlos@becker.software
   licenses:
     - MIT
+- repo: vaur
+  srcname: tasktimer-bin
+  binname: tasktimer-bin
+  visiblename: tasktimer-bin
+  version: 1.12.0
+  origversion: 1.12.0-1
+  status: newest
+  summary: Task Timer (tt) is a dead simple TUI task timer
+  maintainers:
+    - caarlos0@aur
+  licenses:
+    - MIT
