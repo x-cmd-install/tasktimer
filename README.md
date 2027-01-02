@@ -49,12 +49,12 @@ Total: **1,037** lines of code across **25** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-11-02 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-10-03 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-07-05 | 0 | 1 | 0 | 0 | 0 | 0 |
-| 360d | 2026-01-06 | 1 | 11 | 2 | 1 | 0 | 12 |
-| last720d | 2025-01-11 | 1 | 46 | 2 | 1 | 0 | 47 |
+| 30d | 2026-12-03 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-11-03 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-10-04 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-07-06 | 0 | 1 | 0 | 0 | 0 | 0 |
+| 360d | 2026-01-07 | 1 | 11 | 2 | 0 | 0 | 12 |
+| last720d | 2025-01-12 | 1 | 46 | 2 | 1 | 0 | 47 |
 
 ## Release assets
 
@@ -74,6 +74,14 @@ Total: **1,037** lines of code across **25** files in the top 5 languages.
 | [tt_windows_amd64.zip](https://github.com/caarlos0/tasktimer/releases/download/v1.12.0/tt_windows_amd64.zip) | 6.9 MiB | `native/win/x64` |
 | [tt_windows_arm64.zip](https://github.com/caarlos0/tasktimer/releases/download/v1.12.0/tt_windows_arm64.zip) | 6.2 MiB | `native/win/arm64` |
 
+## Distribution status
+
+Reported by **9** distros on [repology.org](https://repology.org/project/tasktimer). **5** are ✅ on the latest upstream release, **4** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Nix unstable | `1.12.0` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for tasktimer lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `tasktimer` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -83,4 +91,4 @@ Install metadata for tasktimer lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T07:47:22Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T07:35:21Z._
